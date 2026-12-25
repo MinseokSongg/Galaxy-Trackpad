@@ -1,0 +1,6 @@
+{
+  "name": "BookPen Bridge",
+  "description": "갤럭시 S26 울트라의 Wacom EMR S펜을 갤럭시북5 프로 정전식 터치 노트북에서 실시간으로 사용할 수 있게 해주는 웹소켓 디지타이저 브릿지 및 Windows 11 PT_PEN 드라이버 생성 소프트웨어",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
